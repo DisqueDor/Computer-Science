@@ -136,6 +136,7 @@
     <Content Include="drawable\fox1.jpg" />
     <Content Include="drawable\fox2.jpg" />
     <Content Include="drawable\fox3.jpg" />
+    <Content Include="drawable\logo.jpg" />
     <Content Include="elephant.html" />
     <Content Include="favicon.ico" />
     <Content Include="four.html" />
@@ -146,6 +147,7 @@
     <Content Include="leopard.html" />
     <Content Include="lion.html" />
     <Content Include="looz.html" />
+    <Content Include="manage.aspx" />
     <Content Include="MyForm.aspx" />
     <Content Include="pudu.html" />
     <Content Include="Scripts\bootstrap.bundle.js" />
@@ -251,6 +253,13 @@
     </Compile>
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="manage.aspx.cs">
+      <DependentUpon>manage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="manage.aspx.designer.cs">
+      <DependentUpon>manage.aspx</DependentUpon>
     </Compile>
     <Compile Include="MyForm.aspx.cs">
       <DependentUpon>MyForm.aspx</DependentUpon>

@@ -7,8 +7,37 @@
     <title></title>
 </head>
 <body dir="rtl">
-    <h1>טופס רישום</h1>
+    <style>
+        .newest{
+             border: 1px solid blue;
+        }
+        td, th {
+            text-align: center;
+        }   
+    </style>
+    
     <form method="post" runat="server">
+                <table style="width:1200px;" border="1" text-align="center"; class="newest">
+            <tr>
+                <th>שלום אורח</th>
+                <td colspan="5" rowspan="2"><img src="drawable/logo.jpg" style="width:600px; height:200px;" /></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>הרשם</td>
+                <td></td>
+            </tr>
+    <tr>
+    <td>התחבר</td>
+    <td> <a href="Animals.HTML">בעלי חיים</a></td>
+    <td> <a href="looz.html">מערכת שעות</a></td>
+    <td> <a href="MyForm.aspx">טופס</a></td>
+    <td><a href="manage.aspx">כניסת מנהלים</a></td>
+    <td> <a href="gallery.html">גלריה</a></td>
+    <td>מונה מבקרים</td>
+    </tr>
+        </table>
+        <h1>טופס רישום</h1>
         <table>
             <tr>
                 <td>שם משתמש</td>
