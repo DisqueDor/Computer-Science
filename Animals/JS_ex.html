@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <script>
+function checkAnswer()
+{ 
+    var res = document.getElementById("result").value;
+    if (res == n1 + n2)
+        document.getElementById("msg").innerHTML = "יפה מאוד";
+    else
+        document.getElementById("msg").innerHTML = "נסה שוב";
+
+}
+    </script>
+    <meta charset="utf-8" />
+    <title></title>
+</head>
+<body>
+    <input type="text" size="10" id="num1" disabled /> +
+    <input type="text" size="10" id="num2" disabled /> =
+    <input type="text" size="10" id="result"/>
+    <script>
+var n1 = 8;
+var n2 = 3;
+document.getElementById("num1").value = n1;
+document.getElementById("num2").value = n2;
+    </script>
+    <input type="button"  value="בדוק" onclick="    checkAnswer();"/>
+    <p id="msg"></p>
+</body>
+</html>
